@@ -1,11 +1,9 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #333;
-  background: #fff;
-}
+/* prose-content: styles for WYSIWYG-rendered HTML */
+.prose-content h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 1rem; color: #1B2033; }
+.prose-content h2 { font-size: 1.65rem; font-weight: 700; margin-bottom: 0.875rem; color: #1B2033; }
+.prose-content h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #1B2033; }
+.prose-content p  { margin-bottom: 1rem; }
+.prose-content ul, .prose-content ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+.prose-content li { margin-bottom: 0.35rem; }
+.prose-content a  { color: #39C077; }
+.prose-content strong { font-weight: 700; }

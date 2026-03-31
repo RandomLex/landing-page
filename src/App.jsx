@@ -1,10 +1,15 @@
-function App() {
+import { Routes, Route, Navigate } from 'react-router-dom'
+import LandingPage    from './pages/LandingPage'
+import AdminLogin     from './pages/AdminLogin'
+import AdminDashboard from './pages/AdminDashboard'
+
+export default function App() {
   return (
-    <div style={{ textAlign: 'center', padding: '2rem', fontFamily: 'system-ui, sans-serif' }}>
-      <h1>Event Landing Page</h1>
-      <p>Skeleton is ready. Run Claude Code to build the app.</p>
-    </div>
+    <Routes>
+      <Route path="/"             element={<LandingPage />} />
+      <Route path="/admin/login"  element={<AdminLogin />} />
+      <Route path="/admin"        element={<AdminDashboard />} />
+      <Route path="*"             element={<Navigate to="/" replace />} />
+    </Routes>
   )
 }
-
-export default App
