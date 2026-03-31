@@ -32,12 +32,12 @@ export default function AdminDashboard() {
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
           <span style={{ fontWeight: 800, fontSize: '1.3rem', letterSpacing: '-0.01em' }}>
-            <span style={{ color: '#F47920' }}>E</span>PAM
+            <span style={{ color: '#39C077' }}>E</span>PAM
           </span>
           <span style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.85rem' }}>Admin Dashboard</span>
         </div>
         <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
-          <Link to="/" target="_blank" style={{ color: '#F47920', fontSize: '0.875rem', textDecoration: 'none' }}>
+          <Link to="/" target="_blank" style={{ color: '#39C077', fontSize: '0.875rem', textDecoration: 'none' }}>
             View Page ↗
           </Link>
           <button onClick={handleLogout} style={{
@@ -57,8 +57,8 @@ export default function AdminDashboard() {
             <button key={tab} onClick={() => setActiveTab(tab)} style={{
               background: 'none', border: 'none', padding: '1rem 1.25rem',
               fontWeight: activeTab === tab ? 700 : 400,
-              color: activeTab === tab ? '#F47920' : '#4A4A4A',
-              borderBottom: activeTab === tab ? '2px solid #F47920' : '2px solid transparent',
+              color: activeTab === tab ? '#39C077' : '#4A4A4A',
+              borderBottom: activeTab === tab ? '2px solid #39C077' : '2px solid transparent',
               cursor: 'pointer', fontSize: '0.9rem', transition: 'color 0.15s',
             }}>
               {tab}
@@ -155,7 +155,7 @@ function BlockCard({ block, idx, total, editing, onEdit, onSave, onCancel, onDel
   return (
     <div style={{
       background: '#fff', borderRadius: 8, border: '1px solid #e0e0e0',
-      overflow: 'hidden', boxShadow: editing ? '0 0 0 2px #F47920' : 'none',
+      overflow: 'hidden', boxShadow: editing ? '0 0 0 2px #39C077' : 'none',
       transition: 'box-shadow 0.2s',
     }}>
       {/* Card header */}
@@ -169,7 +169,7 @@ function BlockCard({ block, idx, total, editing, onEdit, onSave, onCancel, onDel
           <span style={{ fontWeight: 600, fontSize: '0.9rem', color: '#1B2033' }}>
             {LABEL[block.type] || block.type}
           </span>
-          {block.id === 'hero' && <span style={{ fontSize: '0.7rem', background: '#F47920', color: '#fff', padding: '1px 6px', borderRadius: 3, fontWeight: 700 }}>HERO</span>}
+          {block.id === 'hero' && <span style={{ fontSize: '0.7rem', background: '#39C077', color: '#fff', padding: '1px 6px', borderRadius: 3, fontWeight: 700 }}>HERO</span>}
         </div>
         <div style={{ display: 'flex', gap: '0.4rem', alignItems: 'center' }}>
           <button className="btn-ghost" onClick={() => onMove('up')} disabled={idx === 0} title="Move up" style={{ padding: '0.3rem 0.6rem' }}>↑</button>

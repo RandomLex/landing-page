@@ -13,10 +13,12 @@ export default function Navbar({ showAdminBar = false }) {
   return (
     <nav className="navbar">
       <Link to="/" className="epam-logo" style={{ textDecoration: 'none' }}>
-        <span className="logo-e">E</span>PAM
+        <span><span className="logo-e">E</span>PAM</span>
         <span style={{
-          fontSize: '0.7rem', fontWeight: 400, opacity: 0.6,
-          marginLeft: 4, letterSpacing: '0.08em', textTransform: 'uppercase'
+          fontSize: '0.7rem', fontWeight: 400, opacity: 0.5,
+          borderLeft: '1px solid rgba(255,255,255,0.3)',
+          paddingLeft: '0.6rem', marginLeft: '0.25rem',
+          letterSpacing: '0.1em', textTransform: 'uppercase',
         }}>Events</span>
       </Link>
 

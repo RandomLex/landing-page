@@ -68,7 +68,7 @@ function HeroBlock({ block, onRegister }) {
       )}
       <div style={{ position: 'relative', zIndex: 1, maxWidth: 760, width: '100%' }}>
         <span style={{
-          display: 'inline-block', background: '#F47920',
+          display: 'inline-block', background: '#39C077',
           fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.12em',
           textTransform: 'uppercase', padding: '0.3rem 0.85rem', borderRadius: 3, marginBottom: '1.5rem',
         }}>EPAM Event</span>
@@ -167,7 +167,7 @@ function InlineRegSection({ onSuccess }) {
     }}>
       <div style={{ maxWidth: 520, margin: '0 auto' }}>
         <p style={{
-          color: '#F47920', fontWeight: 700, fontSize: '0.8rem',
+          color: '#39C077', fontWeight: 700, fontSize: '0.8rem',
           letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: '0.75rem',
         }}>Don't miss out</p>
         <h2 style={{ color: '#fff', fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', marginBottom: '0.75rem' }}>

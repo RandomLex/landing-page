@@ -75,7 +75,7 @@ export default function RegistrationModal({ onClose, onSuccess }) {
 function EpamLogoSmall() {
   return (
     <span style={{ fontWeight: 800, fontSize: '1.1rem', color: '#1B2033', letterSpacing: '-0.01em' }}>
-      <span style={{ color: '#F47920' }}>E</span>PAM
+      <span style={{ color: '#39C077' }}>E</span>PAM
     </span>
   )
 }

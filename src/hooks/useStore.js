@@ -4,7 +4,7 @@ const DEFAULT_BLOCKS = [
   {
     id: 'hero',
     type: 'hero',
-    imageUrl: '',
+    imageUrl: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80',
     title: 'EPAM Tech Summit 2025',
     subtitle: 'Join us for a day of innovation, technology, and collaboration',
     overlayOpacity: 0.45,

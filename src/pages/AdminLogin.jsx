@@ -39,7 +39,7 @@ export default function AdminLogin() {
         {/* Logo */}
         <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
           <div style={{ fontSize: '1.8rem', fontWeight: 800, color: '#1B2033', letterSpacing: '-0.01em' }}>
-            <span style={{ color: '#F47920' }}>E</span>PAM
+            <span style={{ color: '#39C077' }}>E</span>PAM
           </div>
           <p style={{ color: '#4A4A4A', fontSize: '0.9rem', marginTop: '0.25rem' }}>Admin Portal</p>
         </div>
